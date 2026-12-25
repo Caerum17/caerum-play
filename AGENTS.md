@@ -2,7 +2,7 @@
 
 适用于 GPT、Codex、Claude 等任何 AI。本仓库是公开的，不要写入密码、密钥或服务器信息。
 
-**本仓库只负责一个网站：www.caerum.top（Caerum 工作室介绍页）。**
+**本仓库只负责一个网站：play.caerum.top（异闻馆）。**
 
 ## Yip 的其他项目在别处
 
